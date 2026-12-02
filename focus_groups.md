@@ -30,7 +30,6 @@ Current FOCUS Groups
 
 ### FOCUS Semantic Conventions for OpenTelemetry Working Group
 
-  * Charter: [wg_charter_semantic_conventions_otel.md](wg_charter_semantic_conventions_otel.md)
   * FOCUS Group Repository: https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv
 
 <table>
@@ -44,7 +43,7 @@ Current FOCUS Groups
  </thead>
  <tbody>
     <tr>
-        <td>TBD to Present</td> 
+        <td>4-Dec-26 to Present</td> 
         <td>Shawn Alpay</td>
         <td>FinOps Foundation</td>
     </tr>

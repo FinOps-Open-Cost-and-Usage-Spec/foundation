@@ -20,7 +20,7 @@ The current members of the FOCUS Steering Committee are:
 | 5    | Open               |                    |                    |                  |                            |                          |
 | 6    | Adobe              | Ben Olson          | 11/08/2024         | 3/2027 *         | 10/03/2025                 | 3/2027 *                 |
 | 7    | Capital One        | John Ely           | 10/10/2023         | 10/10/2027       | 3/03/2026                  | 10/10/2027               |
-| 8    | Walmart            | Karl Kraft         | 11/10/2025         | 10/10/2027       | 10/10/2023                 | 10/10/2027               |
+| 8    | Walmart            | Karl Kraft         | 10/10/2023         | 10/10/2027       | 11/10/2025                 | 10/10/2027               |
 | 9    | Open               |                    |                    |                  |                            |                          |
 | 10   | Open               |                    |                    |                  |                            |                          |
 | 11   | Open               |                    |                    |                  |                            |                          |
@@ -65,7 +65,7 @@ One of the more important duties of the Steering Committee is the approval of th
 
 Section 3 of the [Membership Agreement](FOCUS_-_Membership_Agreement_Package_for_use.pdf) sets Steering Committee composition as "Designated by Steering Committee Consensus." The Steering Committee nominates, accepts, and removes members from the Steering Member membership class, subject to each nominee's agreement to serve. Every Steering Committee member must work for an organization that has signed the FOCUS Membership Agreement.
 
-When a seat is open or a term ends, the Steering Committee identifies candidates that match the seat's desired skill and appoints one by consensus.
+When a seat is open or a term ends, the Steering Committee identifies candidates that fit the seat's category and appoints one by consensus.
 
 ### Relationship with the Foundations
 
@@ -73,21 +73,21 @@ The FinOps Foundation and the Tokenomics Foundation fund the FOCUS project. The 
 
 ### Steering Committee Composition
 
-| Seat | Category              | Desired skill                  |
-| ---- | --------------------- | ------------------------------ |
-| 1    | Chair (voting)        | Project management             |
-| 2    | Data generator        | Cloud service provider         |
-| 3    | Data generator        | Cloud service provider         |
-| 4    | Data generator        | Cloud service provider         |
-| 5    | Data generator        | AI model or inference provider |
-| 6    | End user              | SaaS provider                  |
-| 7    | End user              | FinOps                         |
-| 8    | End user              | FinOps                         |
-| 9    | End user              | ITAM                           |
-| 10   | End user              | AI                             |
-| 11   | End user              | ITFM/TBM                       |
-| 12   | Billing data consumer | AI or cloud tooling vendor     |
-| 13   | OpenTelemetry user    | OpenTelemetry                  |
+| Seat | Category              |
+| ---- | --------------------- |
+| 1    | Chair (voting)        |
+| 2    | Data generator        |
+| 3    | Data generator        |
+| 4    | Data generator        |
+| 5    | Data generator        |
+| 6    | End user              |
+| 7    | End user              |
+| 8    | End user              |
+| 9    | End user              |
+| 10   | End user              |
+| 11   | End user              |
+| 12   | Billing data consumer |
+| 13   | OpenTelemetry user    |
 
 ### Steering Committee Membership Criteria
 
