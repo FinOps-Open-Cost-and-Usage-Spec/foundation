@@ -18,16 +18,14 @@ The current members of the FOCUS Steering Committee are:
 | 3    | Google             | Sarah McMullin     | 3/29/2023          | 3/29/2027        | 10/10/2023                 | 3/29/2027                |
 | 4    | Microsoft          | Vikram Desai       | 3/29/2023          | 3/29/2027        | 8/01/2025                  | 3/29/2027                |
 | 5    | Open               |                    |                    |                  |                            |                          |
-| 6    | Adobe              | Ben Olson          | 11/08/2024         | 3/2027 *         | 10/03/2025                 | 3/2027 *                 |
+| 6    | Adobe              | Ben Olson          | 11/08/2024         | 3/29/2027        | 10/03/2025                 | 3/29/2027                |
 | 7    | Capital One        | John Ely           | 10/10/2023         | 10/10/2027       | 3/03/2026                  | 10/10/2027               |
 | 8    | Walmart            | Karl Kraft         | 10/10/2023         | 10/10/2027       | 11/10/2025                 | 10/10/2027               |
 | 9    | Open               |                    |                    |                  |                            |                          |
 | 10   | Open               |                    |                    |                  |                            |                          |
 | 11   | Open               |                    |                    |                  |                            |                          |
 | 12   | IBM Cloudability   | Casey Doran        | 11/20/2025         | 11/20/2027       | 11/20/2025                 | 11/20/2027               |
-| 13   | Datadog            | Deeja Cruz         | 11/08/2024         | 3/2027 *         | 3/30/2026                  | 3/2027 *                 |
-
-\* The original term ended 11/08/2026. The FinOps Foundation Governing Board extended this placement to March 2027, when the Steering Committee must reappoint the seat.
+| 13   | Datadog            | Deeja Cruz         | 11/08/2024         | 3/29/2027        | 3/30/2026                  | 3/29/2027                |
 
 Seat numbers refer to the [Steering Committee composition](#steering-committee-composition).
 
