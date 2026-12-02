@@ -16,7 +16,7 @@ The current members of the FOCUS Steering Committee are:
 | 1    | Linux Foundation   | Mike Fuller        | 3/29/2023          | 3/29/2027        | 3/29/2023                  | 3/29/2027                |
 | 2    | Amazon             | Letian Feng        | 10/10/2023         | 10/10/2027       | 1/23/2025                  | 10/10/2027               |
 | 3    | Google             | Sarah McMullin     | 3/29/2023          | 3/29/2027        | 10/10/2023                 | 3/29/2027                |
-| 4    | Microsoft          | Vikram Desai       | 3/29/2023          | 3/29/2027        | 8/01/2025                  | 3/29/2027                |
+| 4    | Microsoft          | Praveen Jain       | 3/29/2023          | 3/29/2027        | 12/04/2026                 | 3/29/2027                |
 | 5    | Open               |                    |                    |                  |                            |                          |
 | 6    | Adobe              | Ben Olson          | 11/08/2024         | 3/29/2027        | 10/03/2025                 | 3/29/2027                |
 | 7    | Capital One        | John Ely           | 10/10/2023         | 10/10/2027       | 3/03/2026                  | 10/10/2027               |
@@ -44,6 +44,7 @@ We thank all our prior Steering Committee members for their contribution:
 | Walmart     | Tim O'Brien      | 10/10/2023                | 11/10/2025                |
 | Capital One | Jerzy Grzywinski | 6/02/2025                 | 3/03/2026                 |
 | Datadog     | Christopher Harris | 11/08/2024              | 3/30/2026                 |
+| Microsoft   | Vikram Desai     | 8/01/2025                 | 12/04/2026                |
 
 One of the more important duties of the Steering Committee is the approval of the Specifications and other works produced as a consensus product of the FOCUS Working Groups.
 
