@@ -15,7 +15,30 @@ FOCUS Operating Procedures
 
 ## 2.1 Organization Structure
 
-![Org Structure](images/org_structure.png?raw=true "Org Structure")
+```mermaid
+flowchart LR
+  subgraph MEM["Membership"]
+    direction TB
+    SM["<b>Steering Members</b><br/>Eligible for appointment to the Steering Committee by Steering Committee consensus; may be members of, contribute to, and vote in FOCUS Groups"]
+    GM["<b>General Members</b><br/>Not currently distinguished from Contributor Members (not used)"]
+    CM["<b>Contributor Members</b><br/>All organizations join at this level; may be members of, contribute to, and vote in FOCUS Groups"]
+  end
+  subgraph OPS["Operating Groups"]
+    direction TB
+    SC["<b>Steering Committee</b><br/>Appointed by Steering Committee consensus"]
+    GL["<b>FOCUS (Working) Group Leads</b><br/>Appointed by Steering Committee"]
+    GMem["<b>FOCUS (Working) Group Members</b><br/>Appointed by FOCUS Group Lead"]
+  end
+  subgraph SUP["Support"]
+    direction TB
+    ST["<b>Staff</b><br/>Ops, technical, PM"]
+    GH["<b>GitHub Support</b><br/>Maintainers and Editors, appointed by FOCUS Group Leads"]
+  end
+  SM --> SC
+  SC --> GL
+  GL --> GMem
+  GL --> GH
+```
 
 ### 2.1.1 Steering Committee
   
@@ -515,7 +538,7 @@ If there is any ambiguity between these definitions here and in the above docume
 | Editor(s) | A member of a Working Group who is responsible to edit and maintain a document. |
 | e-Vote | Electronic Vote. |
 | Issue(s) | An important topic or problem for debate or discussion. Normally, in Issues are tracked in Github. |
-|      Steering Group member | A member of the Organization that has been selected by the FinOps Foundation Governing Board as a coordinator for the FOCUS Group Project activities.<br/>A Steering Group member is the person (or persons) responsible for the direction or movement of an Organization Working Groups. He/she/they are committed to improving, driving, and ensuring an outcome.<br/>A Steering Group member doesn’t necessarily have to be someone who writes the data specification. It could be someone who’s done a lot of work evangelizing the Organization, or written documentation that made the Organization more accessible to others. Regardless of what they do day-to-day, a Steering Group member is probably someone who feels responsible over the direction of the project and is committed to improving it.<br/>A Steering Group member is the final control point for contributions to a specification. Typically Pull Requests will be proposed by members and approved by the working group following consensus rules. The Steering Group member ensures the contribution rules are followed and that consensus has been met, especially for controversial or disputed contributions. The Steering Group member(s) should be the ones that merge the PR into the baseline (“main” branch). |
+|      Steering Group member | A member of the Organization that has been appointed by Steering Committee consensus, as described in [steering_committee.md](steering_committee.md), as a coordinator for the FOCUS Group Project activities.<br/>A Steering Group member is the person (or persons) responsible for the direction or movement of an Organization Working Groups. They are committed to improving, driving, and ensuring an outcome.<br/>A Steering Group member doesn’t necessarily have to be someone who writes the data specification. It could be someone who’s done a lot of work evangelizing the Organization, or written documentation that made the Organization more accessible to others. Regardless of what they do day-to-day, a Steering Group member is probably someone who feels responsible over the direction of the project and is committed to improving it.<br/>A Steering Group member is the final control point for contributions to a specification. Typically Pull Requests will be proposed by members and approved by the working group following consensus rules. The Steering Group member ensures the contribution rules are followed and that consensus has been met, especially for controversial or disputed contributions. The Steering Group member(s) should be the ones that merge the PR into the baseline (“main” branch). |
 | Member(s) | A person that belongs to a company that has signed the Organization Membership Application, Project and Working Group Charter(s) |
 | Membership Application |  A document that provides legal information about rights and obligations of being a member company of an Organization. |
 | Participant | A Participant is any individual creating content or commenting on an Issue or Pull Request. |

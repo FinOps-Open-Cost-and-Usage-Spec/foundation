@@ -11,17 +11,25 @@ The FOCUS Steering Committee is governed by the [Project Charter](FOCUS_-_Member
 
 The current members of the FOCUS Steering Committee are:
 
-| Member             | Representative     | Member term begins | Member term ends | Representative term begins | Representative term ends |
-| ------------------ | ------------------ | ------------------ | ---------------- | -------------------------- | ------------------------ |
-| Linux Foundation   | Mike Fuller        | 3/29/2023          | 3/29/2027        | 3/29/2023                  | 3/29/2027                |
-| Microsoft          | Vikram Desai       | 3/29/2023          | 3/29/2027        | 8/01/2025                  | 3/29/2027                |
-| Google             | Sarah McMullin     | 3/29/2023          | 3/29/2027        | 10/10/2023                 | 3/29/2027                |
-| Amazon             | Letian Feng        | 10/10/2023         | 10/10/2027       | 1/23/2025                  | 10/10/2027               |
-| Walmart            | Karl Kraft         | 11/10/2025         | 10/10/2027       | 10/10/2023                 | 10/10/2027               |
-| Capital One        | John Ely           | 10/10/2023         | 10/10/2027       | 3/03/2026                  | 10/10/2027               |
-| Adobe              | Ben Olson          | 11/08/2024         | 11/08/2026       | 10/03/2025                 | 11/08/2026               |
-| Datadog            | Deeja Cruz         | 11/08/2024         | 11/08/2026       | 3/30/2026                  | 11/08/2026               |
-| IBM Cloudability   | Casey Doran        | 11/20/2025         | 11/20/2027       | 11/20/2025                 | 11/20/2027               |
+| Seat | Member             | Representative     | Member term begins | Member term ends | Representative term begins | Representative term ends |
+| ---- | ------------------ | ------------------ | ------------------ | ---------------- | -------------------------- | ------------------------ |
+| 1    | Linux Foundation   | Mike Fuller        | 3/29/2023          | 3/29/2027        | 3/29/2023                  | 3/29/2027                |
+| 2    | Amazon             | Letian Feng        | 10/10/2023         | 10/10/2027       | 1/23/2025                  | 10/10/2027               |
+| 3    | Google             | Sarah McMullin     | 3/29/2023          | 3/29/2027        | 10/10/2023                 | 3/29/2027                |
+| 4    | Microsoft          | Vikram Desai       | 3/29/2023          | 3/29/2027        | 8/01/2025                  | 3/29/2027                |
+| 5    | Open               |                    |                    |                  |                            |                          |
+| 6    | Adobe              | Ben Olson          | 11/08/2024         | 3/2027 *         | 10/03/2025                 | 3/2027 *                 |
+| 7    | Capital One        | John Ely           | 10/10/2023         | 10/10/2027       | 3/03/2026                  | 10/10/2027               |
+| 8    | Walmart            | Karl Kraft         | 11/10/2025         | 10/10/2027       | 10/10/2023                 | 10/10/2027               |
+| 9    | Open               |                    |                    |                  |                            |                          |
+| 10   | Open               |                    |                    |                  |                            |                          |
+| 11   | Open               |                    |                    |                  |                            |                          |
+| 12   | IBM Cloudability   | Casey Doran        | 11/20/2025         | 11/20/2027       | 11/20/2025                 | 11/20/2027               |
+| 13   | Datadog            | Deeja Cruz         | 11/08/2024         | 3/2027 *         | 3/30/2026                  | 3/2027 *                 |
+
+\* The original term ended 11/08/2026. The FinOps Foundation Governing Board extended this placement to March 2027, when the Steering Committee must reappoint the seat.
+
+Seat numbers refer to the [Steering Committee composition](#steering-committee-composition).
 
 #### Emeriti
 
@@ -41,7 +49,7 @@ We thank all our prior Steering Committee members for their contribution:
 
 One of the more important duties of the Steering Committee is the approval of the Specifications and other works produced as a consensus product of the FOCUS Working Groups.
 
-  The FOCUS Steering Committee is initially composed of a representative of the founding members of the Organization and it has a single primary member representing each company. Additional Steering Committee members will be appointed by the FinOps Foundation Governing Board as specified in the FOCUS Project Governance document.
+  The FOCUS Steering Committee has 13 seats. Each member company holds one seat and names a single primary representative. The Steering Committee appoints its members by consensus, as described in [Becoming a FOCUS Steering Committee Member](#becoming-a-focus-steering-committee-member).
 
   Each Steering Committee meeting is called on a regular interval, although this interval can be ad-hoc as long as the proper notice is given.
 
@@ -55,20 +63,37 @@ One of the more important duties of the Steering Committee is the approval of th
 
 ### Becoming a FOCUS Steering Committee Member
 
-Section 3 of the [Project Charter](FOCUS_-_Membership_Agreement_Package_for_use.pdf) describes the composition of the Steering Committee. Membership levels of Member organizations are managed by the FinOps Foundation and Steering Committee memberships are voted on and approved by the FinOps Foundation Governing Board.
+Section 3 of the [Membership Agreement](FOCUS_-_Membership_Agreement_Package_for_use.pdf) sets Steering Committee composition as "Designated by Steering Committee Consensus." The Steering Committee nominates, accepts, and removes members from the Steering Member membership class, subject to each nominee's agreement to serve. Every Steering Committee member must work for an organization that has signed the FOCUS Membership Agreement.
 
+When a seat is open or a term ends, the Steering Committee identifies candidates that match the seat's desired skill and appoints one by consensus.
+
+### Relationship with the Foundations
+
+The FinOps Foundation and the Tokenomics Foundation fund the FOCUS project. The Steering Committee informs both Governing Boards of project activities and decisions, and consults them for feedback. The Governing Boards influence the project through funding, consultation, and feedback; they do not appoint Steering Committee members.
+
+### Steering Committee Composition
+
+| Seat | Category              | Desired skill                  |
+| ---- | --------------------- | ------------------------------ |
+| 1    | Chair (voting)        | Project management             |
+| 2    | Data generator        | Cloud service provider         |
+| 3    | Data generator        | Cloud service provider         |
+| 4    | Data generator        | Cloud service provider         |
+| 5    | Data generator        | AI model or inference provider |
+| 6    | End user              | SaaS provider                  |
+| 7    | End user              | FinOps                         |
+| 8    | End user              | FinOps                         |
+| 9    | End user              | ITAM                           |
+| 10   | End user              | AI                             |
+| 11   | End user              | ITFM/TBM                       |
+| 12   | Billing data consumer | AI or cloud tooling vendor     |
+| 13   | OpenTelemetry user    | OpenTelemetry                  |
 
 ### Steering Committee Membership Criteria
 
-  The FinOps Foundation Governing Board has set the following criteria for the FOCUS Project Steering Committee make up.
-
-  Criteria for appointment to the FOCUS Steering Committee from among FOCUS Members:
-  *  One member from the F2 Staff/Linux Foundation to initialize the project
-  *  At least 2 should represent Cloud Service Providers as producers of cloud billing data
-  *  At least 2 should be Premier Members of FinOps Foundation
-  *  At least 2 should be Consumers of the FOCUS work outputs and cloud billing data
-
-  FinOps Foundation Governing Board designates all FOCUS Steering Committee members. The FinOps Foundation Governing Board may add/remove FOCUS Steering Committee members and reserve the right to alter the criteria.
+  * One seat per company.
+  * Terms are two years and staggered.
+  * A company that fits two categories counts in only one.
 
 ### Security policy
 
