@@ -17,7 +17,6 @@ FOCUS Operating Procedures
 
 
 ```mermaid
-%%{init: {"flowchart": {"curve": "stepBefore", "nodeSpacing": 50, "rankSpacing": 60}}}%%
 
 flowchart TD
 
@@ -66,7 +65,7 @@ flowchart TD
   * **FOCUS Specification**: this work takes place in the [FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec) GitHub repository. Its parent body is the **Members Group**, where the group's decisions are approved. Technical topics are discussed and developed in **Task Forces** and **Open Forums**, then sent to the Members Group for approval. **Maintainers** are Members who lead the technical work on the features for each release. A **Chair** leads the group's activities, and **Conveners** support the Task Forces.
 
   A **Program Manager** supports the activities of both Working Groups.
-  
+
 ### 2.1.1 Steering Committee
   
   The Steering Committee roles, responsibilities, and processes are covered in [steering_committee.md](steering_committee.md).
