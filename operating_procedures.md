@@ -15,30 +15,56 @@ FOCUS Operating Procedures
 
 ## 2.1 Organization Structure
 
+
 ```mermaid
-flowchart LR
-  subgraph MEM["Membership"]
-    direction TB
-    SM["<b>Steering Members</b><br/>Eligible for appointment to the Steering Committee by Steering Committee consensus; may be members of, contribute to, and vote in FOCUS Groups"]
-    GM["<b>General Members</b><br/>Not currently distinguished from Contributor Members (not used)"]
-    CM["<b>Contributor Members</b><br/>All organizations join at this level; may be members of, contribute to, and vote in FOCUS Groups"]
-  end
-  subgraph OPS["Operating Groups"]
-    direction TB
-    SC["<b>Steering Committee</b><br/>Appointed by Steering Committee consensus"]
-    GL["<b>FOCUS (Working) Group Leads</b><br/>Appointed by Steering Committee"]
-    GMem["<b>FOCUS (Working) Group Members</b><br/>Appointed by FOCUS Group Lead"]
-  end
-  subgraph SUP["Support"]
-    direction TB
-    ST["<b>Staff</b><br/>Ops, technical, PM"]
-    GH["<b>GitHub Support</b><br/>Maintainers and Editors, appointed by FOCUS Group Leads"]
-  end
-  SM --> SC
-  SC --> GL
-  GL --> GMem
-  GL --> GH
+
+flowchart TD
+
+    TSC["<b>FOCUS<br/>Technical Steering Committee</b><br/>(TSC)"]
+
+    SC["<b>FOCUS<br/>Semantic Conventions for<br/>OpenTelemetry</b>"]
+    FG["<b>FOCUS Group</b>"]
+
+    SCG["<b>Semantic Conventions Group</b><br/><i>(Members)</i>"]
+    MG["<b>Members Group</b><br/><i>(Members)</i>"]
+
+    TF1["<b>Task Force 1</b><br/><i>(TF-Core 1)</i>"]
+    TF2["<b>Task Force 2</b><br/><i>(TF-Core 2)</i>"]
+    MT["<b>Maintainers</b>"]
+    OF["<b>Open Forum(s)</b><br/><i>free style meeting</i>"]
+
+    TSC --- SC
+    TSC --- FG
+
+    SC --- SCG
+    FG --- MG
+
+    MG --- TF1
+    MG --- TF2
+    MG --- MT
+    MG --- OF
+
+    classDef steering fill:#FCE5CD,stroke:#D6B89C,color:#333333;
+    classDef group fill:#E0D5E7,stroke:#A08EAD,color:#000000;
+    classDef members fill:#F4CCCC,stroke:#C97B7B,color:#000000;
+    classDef taskforce fill:#AFE0E3,stroke:#8CBFC2,color:#333333;
+    classDef maintainers fill:#D5E8D4,stroke:#82A66E,color:#000000;
+
+    class TSC steering;
+    class SC,FG group;
+    class SCG,MG members;
+    class TF1,TF2,OF taskforce;
+    class MT maintainers;
+
+    linkStyle default stroke:#AAAAAA,stroke-width:1px;
 ```
+
+  The FOCUS Project currently runs two Working Groups under the Technical Steering Committee:
+
+  * **FOCUS Semantic Conventions for OpenTelemetry**: this work takes place in the [focus-otel-semconv](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv) GitHub repository under the Community Specification License. A Maintainer and an Editor organize the work.
+  * **FOCUS Specification**: this work takes place in the [FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec) GitHub repository. Its parent body is the **Members Group**, where the group's decisions are approved. Technical topics are discussed and developed in **Task Forces** and **Open Forums**, then sent to the Members Group for approval. **Maintainers** are Members who lead the technical work on the features for each release. A **Chair** leads the group's activities, and **Conveners** support the Task Forces.
+
+  A **Program Manager** supports the activities of both Working Groups.
 
 ### 2.1.1 Steering Committee
   
