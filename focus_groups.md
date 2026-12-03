@@ -16,7 +16,12 @@ Current FOCUS Groups
  </thead>
  <tbody>
     <tr>
-        <td>8-Oct-24 to Present</td> 
+        <td>1-Oct-26 to Present</td> 
+        <td>Matt Cowsert</td>
+        <td>FinOps Foundation</td>
+    </tr>
+    <tr>
+        <td>8-Oct-24 to 1-Oct-26</td> 
         <td>Shawn Alpay</td>
         <td>FinOps Foundation</td>
     </tr>
