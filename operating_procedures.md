@@ -15,7 +15,56 @@ FOCUS Operating Procedures
 
 ## 2.1 Organization Structure
 
-![Org Structure](images/org_structure.png?raw=true "Org Structure")
+
+```mermaid
+
+flowchart TD
+
+    TSC["<b>FOCUS<br/>Technical Steering Committee</b><br/>(TSC)"]
+
+    SC["<b>FOCUS<br/>Semantic Conventions for<br/>OpenTelemetry</b>"]
+    FG["<b>FOCUS Group</b>"]
+
+    SCG["<b>Semantic Conventions Group</b><br/><i>(Members)</i>"]
+    MG["<b>Members Group</b><br/><i>(Members)</i>"]
+
+    TF1["<b>Task Force 1</b><br/><i>(TF-Core 1)</i>"]
+    TF2["<b>Task Force 2</b><br/><i>(TF-Core 2)</i>"]
+    MT["<b>Maintainers</b>"]
+    OF["<b>Open Forum(s)</b><br/><i>free style meeting</i>"]
+
+    TSC --- SC
+    TSC --- FG
+
+    SC --- SCG
+    FG --- MG
+
+    MG --- TF1
+    MG --- TF2
+    MG --- MT
+    MG --- OF
+
+    classDef steering fill:#FCE5CD,stroke:#D6B89C,color:#333333;
+    classDef group fill:#E0D5E7,stroke:#A08EAD,color:#000000;
+    classDef members fill:#F4CCCC,stroke:#C97B7B,color:#000000;
+    classDef taskforce fill:#AFE0E3,stroke:#8CBFC2,color:#333333;
+    classDef maintainers fill:#D5E8D4,stroke:#82A66E,color:#000000;
+
+    class TSC steering;
+    class SC,FG group;
+    class SCG,MG members;
+    class TF1,TF2,OF taskforce;
+    class MT maintainers;
+
+    linkStyle default stroke:#AAAAAA,stroke-width:1px;
+```
+
+  The FOCUS Project currently runs two Working Groups under the Technical Steering Committee:
+
+  * **FOCUS Semantic Conventions for OpenTelemetry**: this work takes place in the [focus-otel-semconv](https://github.com/FinOps-Open-Cost-and-Usage-Spec/focus-otel-semconv) GitHub repository under the Community Specification License. A Maintainer and an Editor organize the work.
+  * **FOCUS Specification**: this work takes place in the [FOCUS_Spec](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec) GitHub repository. Its parent body is the **Members Group**, where the group's decisions are approved. Technical topics are discussed and developed in **Task Forces** and **Open Forums**, then sent to the Members Group for approval. **Maintainers** are Members who lead the technical work on the features for each release. A **Chair** leads the group's activities, and **Conveners** support the Task Forces.
+
+  A **Program Manager** supports the activities of both Working Groups.
 
 ### 2.1.1 Steering Committee
   
@@ -515,7 +564,7 @@ If there is any ambiguity between these definitions here and in the above docume
 | Editor(s) | A member of a Working Group who is responsible to edit and maintain a document. |
 | e-Vote | Electronic Vote. |
 | Issue(s) | An important topic or problem for debate or discussion. Normally, in Issues are tracked in Github. |
-|      Steering Group member | A member of the Organization that has been selected by the FinOps Foundation Governing Board as a coordinator for the FOCUS Group Project activities.<br/>A Steering Group member is the person (or persons) responsible for the direction or movement of an Organization Working Groups. He/she/they are committed to improving, driving, and ensuring an outcome.<br/>A Steering Group member doesn’t necessarily have to be someone who writes the data specification. It could be someone who’s done a lot of work evangelizing the Organization, or written documentation that made the Organization more accessible to others. Regardless of what they do day-to-day, a Steering Group member is probably someone who feels responsible over the direction of the project and is committed to improving it.<br/>A Steering Group member is the final control point for contributions to a specification. Typically Pull Requests will be proposed by members and approved by the working group following consensus rules. The Steering Group member ensures the contribution rules are followed and that consensus has been met, especially for controversial or disputed contributions. The Steering Group member(s) should be the ones that merge the PR into the baseline (“main” branch). |
+|      Steering Group member | A member of the Organization that has been appointed by Steering Committee consensus, as described in [steering_committee.md](steering_committee.md), as a coordinator for the FOCUS Group Project activities.<br/>A Steering Group member is the person (or persons) responsible for the direction or movement of an Organization Working Groups. They are committed to improving, driving, and ensuring an outcome.<br/>A Steering Group member doesn’t necessarily have to be someone who writes the data specification. It could be someone who’s done a lot of work evangelizing the Organization, or written documentation that made the Organization more accessible to others. Regardless of what they do day-to-day, a Steering Group member is probably someone who feels responsible over the direction of the project and is committed to improving it.<br/>A Steering Group member is the final control point for contributions to a specification. Typically Pull Requests will be proposed by members and approved by the working group following consensus rules. The Steering Group member ensures the contribution rules are followed and that consensus has been met, especially for controversial or disputed contributions. The Steering Group member(s) should be the ones that merge the PR into the baseline (“main” branch). |
 | Member(s) | A person that belongs to a company that has signed the Organization Membership Application, Project and Working Group Charter(s) |
 | Membership Application |  A document that provides legal information about rights and obligations of being a member company of an Organization. |
 | Participant | A Participant is any individual creating content or commenting on an Issue or Pull Request. |

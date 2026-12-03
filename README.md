@@ -2,7 +2,7 @@
 
 The FOCUS Project will define and maintain a common, source-neutral, schema and related artifacts for cloud billing, cost, usage, and observability data with mappings to cloud service provider billing data and other common sources of cost and usage data. The specification of the common schema, mappings, metadata, associated reference implementations and use case descriptions will enable organizations to ingest and normalize cloud and related billing data in a way that is compatible with FinOps practices, KPIs and the FinOps Framework.
 
-Project resources are provided by the [FinOps Foundation](https://www.finops.org) Governing Board.
+Project resources are provided by the Tech Value Umbrella in the [Linux Foundation](https://www.linuxfoundation.org), including the [FinOps Foundation](https://www.finops.org) and [Tokenomics Foundation](https://www.tokeneconomics.com).
 
 * [FOCUS Charter v1.0](FOCUS_-_Membership_Agreement_Package_for_use.pdf)
 * [FOCUS Code of Conduct](code_of_conduct.md)
