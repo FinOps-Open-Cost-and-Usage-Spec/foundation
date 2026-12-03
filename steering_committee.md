@@ -62,9 +62,9 @@ One of the more important duties of the Steering Committee is the approval of th
 
 ### Becoming a FOCUS Steering Committee Member
 
-Section 3 of the [Membership Agreement](FOCUS_-_Membership_Agreement_Package_for_use.pdf) sets Steering Committee composition as "Designated by Steering Committee Consensus." The Steering Committee nominates, accepts, and removes members from the Steering Member membership class, subject to each nominee's agreement to serve. Every Steering Committee member must work for an organization that has signed the FOCUS Membership Agreement.
+Section 3 of the [Membership Agreement](FOCUS_-_Membership_Agreement_Package_for_use.pdf) sets Steering Committee composition as "Designated by Steering Committee Consensus." The Steering Committee nominates, accepts, and removes Steering Committee participants, subject to each nominee's agreement to serve. Every Steering Committee member must work for an organization that has signed the FOCUS Membership Agreement.
 
-When a seat is open or a term ends, the Steering Committee identifies candidates that fit the seat's category and appoints one by consensus.
+When a seat is open or a term ends, the Steering Committee identifies candidates that fit the seat's category and desired skill, and appoints one by consensus. The first round of appointments under this process takes place in March 2027.
 
 ### Relationship with the Foundations
 
@@ -72,26 +72,26 @@ The FinOps Foundation and the Tokenomics Foundation fund the FOCUS project. The 
 
 ### Steering Committee Composition
 
-| Seat | Category              |
-| ---- | --------------------- |
-| 1    | Chair (voting)        |
-| 2    | Data generator        |
-| 3    | Data generator        |
-| 4    | Data generator        |
-| 5    | Data generator        |
-| 6    | End user              |
-| 7    | End user              |
-| 8    | End user              |
-| 9    | End user              |
-| 10   | End user              |
-| 11   | End user              |
-| 12   | Billing data consumer |
-| 13   | OpenTelemetry user    |
+| Seat | Category              | Desired skill                  |
+| ---- | --------------------- | ------------------------------ |
+| 1    | Chair (voting)        | Project management             |
+| 2    | Data generator        | Cloud service provider         |
+| 3    | Data generator        | Cloud service provider         |
+| 4    | Data generator        | Cloud service provider         |
+| 5    | Data generator        | AI model or inference provider |
+| 6    | End user              | SaaS provider                  |
+| 7    | End user              | FinOps                         |
+| 8    | End user              | FinOps                         |
+| 9    | End user              | ITAM                           |
+| 10   | End user              | AI                             |
+| 11   | End user              | ITFM/TBM                       |
+| 12   | Billing data consumer | AI or cloud tooling vendor     |
+| 13   | OpenTelemetry user    | OpenTelemetry                  |
 
 ### Steering Committee Membership Criteria
 
   * One seat per company.
-  * Terms are two years and staggered.
+  * New and renewed terms are two years and staggered. Terms in place before March 2027 end on the dates in the members table.
   * A company that fits two categories counts in only one.
 
 ### Security policy
