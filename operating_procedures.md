@@ -28,8 +28,7 @@ flowchart TD
     SCG["<b>Semantic Conventions Group</b><br/><i>(Members)</i>"]
     MG["<b>Members Group</b><br/><i>(Members)</i>"]
 
-    TF1["<b>Task Force 1</b><br/><i>(TF-Core 1)</i>"]
-    TF2["<b>Task Force 2</b><br/><i>(TF-Core 2)</i>"]
+    TF["<b>Task Forces</b>"]
     MT["<b>Maintainers</b>"]
     OF["<b>Open Forum(s)</b><br/><i>free style meeting</i>"]
 
@@ -39,8 +38,7 @@ flowchart TD
     SC --- SCG
     FG --- MG
 
-    MG --- TF1
-    MG --- TF2
+    MG --- TF
     MG --- MT
     MG --- OF
 
@@ -53,7 +51,7 @@ flowchart TD
     class TSC steering;
     class SC,FG group;
     class SCG,MG members;
-    class TF1,TF2,OF taskforce;
+    class TF,OF taskforce;
     class MT maintainers;
 
     linkStyle default stroke:#AAAAAA,stroke-width:1px;
